@@ -1,0 +1,73 @@
+﻿                    # # # # # # # # # # # # # # # # # # #
+                    #  _____________________ ________   #
+                    #  \_   _____/\____    //  _____/   #
+                    #   |    __)    /     //   \  ___   #
+                    #   |     \    /     /_\    \_\  \  #
+                    #   \___  /   /_______ \\______  /  #
+                    #       \/            \/       \/   #
+                    #				    	#
+                    # # # # # # # # # # # # # # # # # # #
+
+Car information
+__________________________________________________________________________
+
+Car name        	: Vulkan
+
+Car Type  		: Original
+
+Top speed		: 48 Mph
+
+Rating/Class   		: Super-Pro
+
+Installed folder       	: ...\cars\vulkanfp
+
+Description           	: ROTOR MASTERPACK was the idea i had in mind, but
+			  back then the cars were made to bring Rollcage into
+			  Re-Volt, with 3D modelled thrusters and boosters.
+			  For this project alone, i'm strictly making more
+			  RotoR custom cars, for probably semi to super class.
+
+			  This one though, the inspiration behind this was our
+			  love for Rumble Racing PS2, therefore paintheart & i
+			  collab on this. Vortex was the original car.
+			  I'm Ziggy, part of Globetrotters Garage, hope that
+			  you peeps like my creations.
+
+
+Author Information
+__________________________________________________________________________
+
+Author Name 	: Fr13ndz0n3dguy and Paintheart
+
+Email Address   : fatahzahran@gmail.com
+
+
+Construction
+__________________________________________________________________________
+
+Base           	: Paintheart's original mesh, referenced from Rumble Racing
+
+Editor(s) used 	: Blender and Paint.net
+
+
+Additional Credits 
+__________________________________________________________________________
+
+-Thanks to the official community who continues to make Re-Volt a fun and 
+attractive game !
+-R6TE and Mightycucumber who taught me blender basics
+-Burner94 for teaching me how to make custom hull on blender
+-Norfair for teaching me how to make ambient occlusion on blender
+-Paintheart for the collab on the great looking 3D rotor-like mesh
+-MightyCucumber for pointing things out on the textures and landing problem
+-All the good responses from the people in Globetrotters Garage
+-All the updates of RVGL
+
+
+Copyright / Permissions
+__________________________________________________________________________
+
+You may do whatever you want with this car but you have to give us credits
+and give credit to the original author.
+Do not distribute without authorization.
+ 
