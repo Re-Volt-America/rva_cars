@@ -329,5 +329,3 @@ Aggression     	0
 }           	; End AI
 
 }
-
-C1FC6B7E
