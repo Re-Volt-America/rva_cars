@@ -342,5 +342,3 @@ Aggression     	0
 }           	; End AI
 
 }
-
-3D8A0499
